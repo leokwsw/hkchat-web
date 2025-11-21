@@ -1,0 +1,21 @@
+{
+ "compilerOptions": {
+  "lib": [
+   "es2017"
+  ],
+  "module": "commonjs",
+  "moduleResolution": "node",
+  "noImplicitReturns": true,
+  "outDir": "lib",
+  "sourceMap": true,
+  "target": "es6",
+  "allowJs": true,
+  "resolveJsonModule": true,
+  "esModuleInterop": true,
+  "skipLibCheck": true
+ },
+ "compileOnSave": true,
+ "include": [
+  "src"
+ ]
+}
